@@ -10,8 +10,6 @@ from motoca import roteiro_motoca
 def main():
     menu()
     
-
-
 #bloco do menu
 def menu():
     os.system('cls' if os.name == 'nt' else 'clear')
@@ -35,8 +33,6 @@ def menu():
             sys.exit()
         case _:
             menu()
-
-    
 
 
 #chamar o main

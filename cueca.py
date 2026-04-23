@@ -43,7 +43,3 @@ class Indio:
             print('Estado do cu: detruido, nao sobrou nada!')
             print('Devido à retenção excessiva de pressão pela CUECA FORTE...\n Quando indio abre os olhos, cu explode!')
         input('enter para continuar: ')
-
-        
-
-

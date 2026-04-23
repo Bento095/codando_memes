@@ -58,9 +58,6 @@ class Casa: # nesta casa
                     print('Parece que não vamos colocar nada')
                     self.temos.append('cueca')
         
-
-
-
     def listar(self):  #checar se nao temos motos e se os chineses foram desrespeitados e define a rota
 
         if "moto" not in self.temos:
@@ -74,8 +71,6 @@ class Casa: # nesta casa
             print(' Nessa casa temos motos, motos, mulheres e colheres e motos')
             continuar()
     
-
-        
     def checagem(self, dicionario_requisitos): #agora faz a funçao genericamente a depender do dicionario recebido como argumento
         contar_temos = Counter(self.temos) #transforma a lista em um dicionario usando a frequencia de um item e um valor para sua chave
         for item, quantidade_minima in dicionario_requisitos.items(): #intera sobre os dicionarios verificando se os requisitos minimos sao suficientes
@@ -92,7 +87,6 @@ class Casa: # nesta casa
     def conhecer_motoca(self): 
         print('Conhecestes a mulher motoca!')
         continuar()
-
 
 class Respeitaveis:
     def __init__(self, nome):
