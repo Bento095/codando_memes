@@ -44,3 +44,7 @@ def menu():
 #chamar o main
 if __name__ == '__main__':
     main()
+
+
+    #no futuro nao sera ecolhida a rota como menu
+    

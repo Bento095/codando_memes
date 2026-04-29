@@ -160,7 +160,7 @@ class Respeitaveis:
 def continuar():
     input('Enter para continuar: ')
 
-# adicionar a rota do meme VAI PEGAR FOGO NA MADEIRA caso vc conheça a mulher motoca e coloque fogo nas roupas do varal
+# adicionar a rota do meme VAI PEGAR FOGO NA MADEIRA caso vc conheça a mulher motoca e coloque fogo nas roupas do varal, implementação a seguir
 
 '''
 rotas
