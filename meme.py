@@ -3,7 +3,7 @@ import os
 import sys
 import time
 from cueca import roteiro_cueca
-from motoca import roteiro_motoca
+from motoca import roteiro_motoca,continuar
 
 
 #bloco main
@@ -16,7 +16,13 @@ def menu():
     print('1 Cueca ' \
     '\n2 Motoca' \
     '\n3 Sair: ')
-    selecao = int(input('Selecione o seu caminho: '))
+    try:
+        selecao = int(input('Selecione o seu caminho: '))
+    except ValueError:
+                print('Apenas numeros ate 3')
+                continuar()
+                menu()
+
     match selecao:
         case 1:
             print('Opção Índio')
